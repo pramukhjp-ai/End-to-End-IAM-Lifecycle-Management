@@ -27,7 +27,7 @@ Created a Microsoft Entra ID tenant named Pramukh Lab to establish a dedicated e
 
 The tenant was used to manage test users, security groups, authentication settings, and identity-related operations.
 
-![Tenant Setup](screenshots/01-tenant-overview.png)
+![Tenant Setup](Screenshots/01-tenant-overview.png)
 
 ## 2. User Provisioning
 
@@ -42,7 +42,7 @@ Configured the employee's profile information, including:
 
 This demonstrates the initial user provisioning process.
 
-![User Provisioning](screenshots/02-rahul-user-created.png)
+![User Provisioning](Screenshots/02-rahul-user-created.png)
 
 ## 3. Security Group Management
 
@@ -57,11 +57,11 @@ Groups created:
 
 These groups demonstrate group-based access management.
 
-![Department Security Groups](screenshots/03-department-groups.png)
+![Department Security Groups](Screenshots/03-department-groups.png)
 
 Added Rahul Sharma to the IT department group based on his initial department assignment.
 
-![User Added to IT Group](screenshots/04-rahul-added-to-it-group.png)
+![User Added to IT Group](Screenshots/04-rahul-added-to-it-group.png)
 
 ## 4. Authentication and MFA Setup
 
@@ -73,15 +73,15 @@ This exercise demonstrates the importance of authentication security in IAM.
 
 ### Security Defaults
 
-![Security Defaults](screenshots/05-security-defaults-enabled.png)
+![Security Defaults](Screenshots/05-security-defaults-enabled.png)
 
 ### Authentication Method Settings
 
-![Authenticator Settings](screenshots/06-authenticator-policy.png)
+![Authenticator Settings](Screenshots/06-authenticator-policy.png)
 
 ### Security Information Registration
 
-![Security Information Registration](screenshots/07-mfa-registration.png)
+![Security Information Registration](Screenshots/07-mfa-registration.png)
 
 ---
 
@@ -102,9 +102,9 @@ Activities performed:
 
 This demonstrates user provisioning and initial group assignment.
 
-![Employee Onboarding Profile](screenshots/08-rahul-onboarding-profile.png)
+![Employee Onboarding Profile](Screenshots/08-rahul-onboarding-profile.png)
 
-![Joiner Group Membership](screenshots/09-joiner-group-membership.png)
+![Joiner Group Membership](Screenshots/09-joiner-group-membership.png)
 
 ## 6. Mover – Department Transfer
 
@@ -123,15 +123,15 @@ This demonstrates access modification based on changes in employee responsibilit
 
 ### Updated Employee Profile
 
-![Updated Employee Profile](screenshots/10-mover-updated-profile.png)
+![Updated Employee Profile](Screenshots/10-mover-updated-profile.png)
 
 ### Removed from Previous Department
 
-![Removed from IT Group](screenshots/11-removed-from-it-group.png)
+![Removed from IT Group](Screenshots/11-removed-from-it-group.png)
 
 ### Added to New Department
 
-![Added to Security Group](screenshots/12-added-to-security-group.png)
+![Added to Security Group](Screenshots/12-added-to-security-group.png)
 
 ## 7. Leaver – Employee Offboarding
 
@@ -149,15 +149,15 @@ This demonstrates account deactivation and session revocation during employee of
 
 ### Account Disablement
 
-![Account Disabled](screenshots/13-rahul-account-disabled.png)
+![Account Disabled](Screenshots/13-rahul-account-disabled.png)
 
 ### Session Revocation
 
-![Sessions Revoked](screenshots/14-rahul-sessions-revoked.png)
+![Sessions Revoked](Screenshots/14-rahul-sessions-revoked.png)
 
 ### Offboarding Verification
 
-![Offboarding Verification](screenshots/15-rahul-offboarding-verification.png)
+![Offboarding Verification](Screenshots/15-rahul-offboarding-verification.png)
 
 ## 8. Audit Log Verification
 
@@ -167,7 +167,7 @@ The audit logs provide visibility into user management operations, profile chang
 
 This demonstrates the importance of audit logging for identity monitoring and accountability.
 
-![IAM Lifecycle Audit Logs](screenshots/16-entra-jml-lifecycle-audit-logs.png)
+![IAM Lifecycle Audit Logs](Screenshots/16-entra-jml-lifecycle-audit-logs.png)
 
 ---
 
